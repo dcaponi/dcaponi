@@ -7,14 +7,19 @@ Over a decade of experience, including leading teams at OneLogin (identity), Cen
 ## Core Philosophy
 
 > Smart people manage complexity, wise people make it simple.
+
 > Ambiguity is a feature, not a bug - embrace it.
+
 > The worst reaction is no reaction.
+
 > A fool in motion goes further than a genius at rest.
 
 ## Future Predictions
 
 > Solo devs and small teams of generalists over large teams of specialists.
+
 > AI writes most of the low level code and the job becomes system design, not just for the build, but to keep the coding agents on the rails.
+
 > Probabilistic approaches to managing ambiguity and uncertainty will win the day so flexibility is key.
 
 ## Research projects
